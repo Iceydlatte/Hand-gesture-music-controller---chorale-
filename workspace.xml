@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="62329404-7f73-41c0-ae3f-711c50f9e792" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/teck.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="30zqOJRxGZKzM5ZwG9IfiBwZiCX" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.gampro.executor&quot;: &quot;Run&quot;,
+    &quot;Python.teck.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/tech expo&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;sshConsole&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="PyConsoleOptionsProvider">
+    <option name="myUseExistingConsole" value="true" />
+    <option name="myCommandQueueEnabled" value="true" />
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b3ae9b5d7125-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.439" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SshConsoleOptionsProvider">
+    <option name="myEncoding" value="UTF-8" />
+    <option name="myConnectionType" value="DEFAULT_SDK" />
+    <option name="myConnectionId" value="" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="62329404-7f73-41c0-ae3f-711c50f9e792" name="Changes" comment="" />
+      <created>1754640716080</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754640716080</updated>
+      <workItem from="1754640717143" duration="3741000" />
+      <workItem from="1754645151113" duration="83000" />
+      <workItem from="1754654185059" duration="2133000" />
+      <workItem from="1754656348312" duration="19000" />
+      <workItem from="1754656566800" duration="527000" />
+      <workItem from="1754665953124" duration="82000" />
+      <workItem from="1754667786625" duration="154000" />
+      <workItem from="1755761654636" duration="4272000" />
+      <workItem from="1755867249309" duration="127000" />
+      <workItem from="1755874244238" duration="3879000" />
+      <workItem from="1755915844491" duration="820000" />
+      <workItem from="1755930963892" duration="2576000" />
+      <workItem from="1755951161605" duration="259000" />
+      <workItem from="1756042475142" duration="162000" />
+      <workItem from="1756129501192" duration="112000" />
+      <workItem from="1756133392470" duration="86000" />
+      <workItem from="1756366707372" duration="6369000" />
+      <workItem from="1756385516535" duration="379000" />
+      <workItem from="1756387787745" duration="210000" />
+      <workItem from="1756392847682" duration="2472000" />
+      <workItem from="1756398901494" duration="671000" />
+      <workItem from="1756469012369" duration="318000" />
+      <workItem from="1756475203020" duration="1700000" />
+      <workItem from="1756476925478" duration="94000" />
+      <workItem from="1756558361531" duration="52000" />
+      <workItem from="1756558548668" duration="1000" />
+      <workItem from="1756559148249" duration="83000" />
+      <workItem from="1756698536342" duration="97000" />
+      <workItem from="1756699270297" duration="773000" />
+      <workItem from="1761106062408" duration="7000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/tech_expo$teck.coverage" NAME="teck Coverage Results" MODIFIED="1756476930817" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/tech_expo$gampro.coverage" NAME="gampro Coverage Results" MODIFIED="1756699993992" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
